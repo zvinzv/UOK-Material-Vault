@@ -3,7 +3,7 @@ import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Alert, AlertTitle, AlertDescription } from "@/components/ui/alert";
 import { Clock12, Code2, FileText, Loader2, LoaderIcon } from "lucide-react"; // تأكد من مكتبة الأيقونات عندك
-
+const MotionAlert = motion(Alert);
 export default function AlertContentCarousel() {
   const [index, setIndex] = useState(0);
 
@@ -35,7 +35,7 @@ export default function AlertContentCarousel() {
 
   return (
     // الـ Alert هنا ثابت لا يتحرك
-    <Alert className="mt-8 min-h-32.5 max-w-xl mx-auto bg-card/25 backdrop-blur-lg overflow-hidden flex flex-col justify-center">
+    <Alert className="mt-8  max-w-xl mx-auto bg-card/25 backdrop-blur-lg overflow-hidden flex flex-col justify-center">
       <AnimatePresence mode="wait">
         <motion.div
           key={alerts[index].id}

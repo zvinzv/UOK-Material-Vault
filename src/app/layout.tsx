@@ -58,7 +58,9 @@ export default function RootLayout({
         </div>
         <NavigationBar />
         <main className="container mx-auto font-sans px-10">
-          <AlertCarousel />
+          <div className="min-h-36">
+            <AlertCarousel />
+          </div>
           {children}
         </main>
       </body>
